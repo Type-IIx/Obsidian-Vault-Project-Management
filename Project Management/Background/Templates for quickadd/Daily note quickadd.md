@@ -3,7 +3,7 @@ Type: DailyNote
 QuickFind: 
 Hours:
 ---
-[Project::  [[ <% tp.file.folder()%> ]] ]
+##### [Project::  [[ <% tp.file.folder()%> ]] ]
 
 <%*
 const DailyNotesFolder = 'Daily notes';
