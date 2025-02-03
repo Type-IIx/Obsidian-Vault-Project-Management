@@ -6,19 +6,13 @@ Completed: false
 Limbo: false
 obsidianUIMode: 
 CoverImg: "[[placeholder.jpg]]"
-CompletionDate:
+CompletionDate: 
+notetoolbar: New Notes
 ---
 
 [DueDate:: <% tp.file.cursor(1)%> ]
 [Urgency:: <% tp.user.urgencyPicker(tp) %> ]
 [Responsible:: <%tp.system.prompt("Who is this projects boss?")%>]
-
-```button
-name Open Daily Note
-type command
-action QuickAdd: daily note
-class button_1
-```
 
 >[!todo] 
 >```dataview
@@ -63,13 +57,6 @@ for (let key of Object.keys(typeDict)) {
 }
 ```
 --- 
-
-```button
-name New Meeting
-type command
-action QuickAdd: Meeting
-class button_1
-```
 
 ```ad-Workflow
 [Workflow](<% tp.system.prompt("Link to Workflow")%>)
