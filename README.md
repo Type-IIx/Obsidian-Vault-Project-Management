@@ -23,7 +23,10 @@ Clicking on New Project will Prompt you with several things. Modify them as you 
 Each new Project-Note is also transformed into a folder. This is done with the Folder notes plugin. I usually leave them empty but feel free to fill them if you want. I personally put everything into the daily notes that are associated with the project. 
 
 ### Daily Notes:
-Clicking the "Open Daily Note" Button prompts you with the option of opening a daily note for either today or tomorrow. This is sufficient for my use case. It will create a new note with todays or tomorrows date and a number. This means you can have multiple daily notes, when you work on multiple things at once on the same day!
+You can open the daily note for today or tomorrow by clicking on the respective buttons located in the toolbar that sticks to the top of your screen. 
+![image](https://github.com/user-attachments/assets/c55bba87-8761-4323-acc2-7f134e130ac9)
+
+It will create a new note with todays or tomorrows date and a number. This means you can have multiple daily notes, when you work on multiple things at once on the same day!
 
 ![image](https://github.com/user-attachments/assets/f21839cb-5ce7-4553-b1e1-8440f8e42fc6)
 
@@ -45,12 +48,11 @@ The base image that is associated with each project is placeholder.jpg and is li
 
 I have also added two CSS-Snippets that allow you to float images, either to the left or right. `![[Pasted image 20240925082325.png|left|150]]` You can change the size by holding alt and scolling! 
 
-![image](https://github.com/user-attachments/assets/3a402e8b-a509-40e5-ac64-d441b218363e)
+![image](https://github.com/user-attachments/assets/fed2bcb1-0e7d-4f83-a947-50a9cb8086fa)
+
 
 ### Misc:
 - If you feel that the project-page is done, you can change the Property obsidianUIMode from empty to preview. This will force this note (and only this note) into reading mode, making the layout nicer. 
 - If you use tables, change the theme.
 - If the Dataview blocks and/or quoteblocks don't render properly try to close Obsidian and reopen. If this doesn't help switch from reading mode to editing mode. I have know idea why this happens.
 - Use the command "File Hider: Toggle Visibility" to either show or hide the daily notes, meetings, background and images folder.
-
-
