@@ -405,6 +405,12 @@
           "type": "Wait",
           "id": "fa2b9d81-5faf-4530-a3b4-8f1bc51f5133",
           "time": 100
+        },
+        {
+          "name": "Templater: Replace templates in the active file",
+          "type": "Obsidian",
+          "id": "c18bea16-0ccd-4eae-83fc-816f284dbb11",
+          "commandId": "templater-obsidian:replace-in-file-templater"
         }
       ],
       "runOnStartup": false
